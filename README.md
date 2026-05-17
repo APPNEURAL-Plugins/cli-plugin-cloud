@@ -1,4 +1,4 @@
-# @appneural/plugin-cloud
+# @appneural/cli-plugin-cloud
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides cloud management and automation tools for the Appneural pla
 ## Installation
 
 ```bash
-npm add @appneural/plugin-cloud
+npm add @appneural/cli-plugin-cloud
 ```
 
 ## Available Commands (using anx tools)
