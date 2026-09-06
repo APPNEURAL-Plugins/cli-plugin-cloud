@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides cloud management and automation tools for the Appneural platform. It enables users to manage cloud resources, automate deployments, and monitor cloud services using intelligent commands and automation.
+This plugin provides cloud management and automation tools for the APPNEURAL platform. It enables users to manage cloud resources, automate deployments, and monitor cloud services using intelligent commands and automation.
 
 ## Benefits
 
